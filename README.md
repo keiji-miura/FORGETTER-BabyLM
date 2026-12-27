@@ -4,6 +4,7 @@ The results (validated losses of next token prediction task) for training minGem
 
 Three major premises: "Input token length = 512", "GPT2 Tokenizer", "No drop-out"
 
+<Updated!> The results when the input token length is 1024 has been added as Supplementary_Summary.
 
 
 ## Installation:
